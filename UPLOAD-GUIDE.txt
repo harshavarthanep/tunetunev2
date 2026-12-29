@@ -1,0 +1,19 @@
+TUNE TUNE — UPDATE 4 (version label stays v1.1)
+
+Upload everything in this folder to the tunetune repo, keeping the same folders. Replace the old files.
+
+  app.js
+  styles.css
+  sw.js
+  package.json
+  README.md
+  UPLOAD-GUIDE.txt
+  desktop/server.js
+  scripts/android-setup.js
+  build/android-extra/java/TuneMediaPlugin.java
+  build/android-extra/java/TuneMediaService.java
+  build/android-extra/java/TuneCallPlayer.java      (new)
+  sounds/   23 mp3 files                              (new folder)
+
+Nothing else changed. The website updates by itself after a minute or two.
+For the Android, Windows, Mac and Linux apps: Actions -> Build apps -> Run workflow, then install the new Android app.
